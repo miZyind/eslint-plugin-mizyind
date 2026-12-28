@@ -39,7 +39,7 @@
     "typescript-eslint": "^8.77.0"
   },
   "devDependencies": {
-    "semantic-release": "^25.0.9"
+    "semantic-release": "^26.0.3"
   },
   "resolutions": {
     "**/npm/**/glob": "^14.0.6",
